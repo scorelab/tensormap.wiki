@@ -1,6 +1,4 @@
 # Create Network Architecture
-
-# Create Network Architecture
 Creation of flow is very simple just start like the usual neural network architecture having input layer containing 10 nodes, first hidden layer having 30 nodes, second demands 50 node and so on then finally output layer nodes equal to no. of classes.
 start with dropping the 10 input nodes from the sidebar then drop 30 hidden node create link from input nodes to the dropped hidden node select multiple node and group them to one layer and so on...  
 <br><br>
