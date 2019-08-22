@@ -45,6 +45,7 @@ Some important development notes:
 ### General
 * The backend was implemented using Flask
 * We have used MySQL as our database.
+* SQLAlchemy was used to communicate with the database
 * TensorFlow Keras was used for model code generation and execution
 * The application as of now is only designed to be used by a single user.
 * The backend of the project consists of several http routes and one socket-based route (for code execution).
@@ -71,7 +72,7 @@ This [Keras function](https://www.tensorflow.org/api_docs/python/tf/keras/models
 * This element only accepts CSV data
 * As of now, the pre-processing element in the project is capable of only handling regression-based CSV manipulations.
 
-**NOTE:** You will notice 2 empty folders named "user_template" and "dataset" in the project structure, do not remove those folders as the user's code template and the uploaded data csv will be saved in those respective folders.
+**NOTE:** You will notice 2 empty folders named "user_template" and "dataset" in the project structure, do not remove those folders as the user's code template and the uploaded data CSV will be saved in those respective folders.
 
 ### Database
 
